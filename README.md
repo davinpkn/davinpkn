@@ -3,6 +3,8 @@
   <img src="./assets/hero-light.svg" alt="Davi Oliveira — AI that ships. Not AI that demos." width="100%">
 </picture>
 
+<br>
+
 I'm Davi Oliveira, a software engineer in Fortaleza, Brazil (UTC−3). For 5+ years
 I've shipped production software — Go and TypeScript backends, React front ends,
 AWS, Postgres, Elasticsearch — and lately most of my work is putting LLMs and
@@ -22,7 +24,7 @@ scaling**.
 **[cajueiro](https://github.com/davinpkn/cajueiro)** — self-hosted AI reporting over SQL. A catalog layer decides what the model can see, Kysely compiles the query, and the result comes back as a live dashboard over MCP.
 <br><sub>TypeScript · MCP · Postgres · Kysely</sub>
 
-**[nala-db-mcp](https://github.com/davinpkn/nala-db-mcp)** — an MCP server that lets an agent query SQLite, Postgres, MySQL and SQL Server, read-only, one `DATABASE_URL` away. `bunx nala-db-mcp`.
+**[nala-db-mcp](https://github.com/davinpkn/nala-db-mcp)** — an MCP server that lets an agent query SQLite, Postgres, MySQL and SQL Server, read-only, one `DATABASE_URL` away. Run it with `bunx nala-db-mcp`
 <br><sub>TypeScript · Bun · MCP · npm</sub>
 
 **[noelle](https://github.com/davinpkn/noelle)** — an in-memory, SQL Server-compatible database for tests, written in Rust. It speaks TDS over TCP, so your real client stack connects unchanged: no container, works on ARM runners.
