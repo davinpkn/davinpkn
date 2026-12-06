@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Davi Oliveira — AI that ships, not AI that demos</title>
+  <desc>Davi Oliveira, software engineer for AI products. Available for freelance work, Fortaleza, Brazil, UTC-3. Go, TypeScript, React, AWS, Postgres, MCP.</desc>
+  <defs>
+    <style>
+      @font-face{font-family:'Geist';src:url(data:font/woff2;base64,d09GMgABAAAAAAWkAA8AAAAACkwAAAVLAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVEQAgQQRCAqJAIcVATYCJANICyYABCAFhCoHIBs2CCguCmNj2dghLB2kjeThOk0/ut0gRBCtldWz+3R7jxBgG4XIjuzHErtEGSBhGGxs7mpN90IsowCogKgf9hlcrKquE50e1Gmzab0FnaQS9DzpJ/Q/wDvn/Kf1nP9jpvvLsGkW4N5oiF0UxVHWgQObjQc2qwIZR90Jnjae2AHAWRxuHNbxLOvVCJQBSRJqhZIGIVDSp4LM0je1hZQcKgICJSP1REjjFQ55xYZDmQosz9NczCrESf2YdQAWlsaJLbAIbUgUwx+4ZoWOKfwazMk+/38in4YQIyB1pX0MlhFCrYQ2EQwXORsQGIsA+095hSJCiFwTAjE4rQLIhBSjJgYplqGNoAYl5tjPdymJqjXYxKlbTyhIpDI4FWmnsASyzn6/3Aublszp0aVDm1bNEclvDFFRI0ILwHCgA8RqgHiC8qWBMCdfbWyoo4fEVrVZXhpZpm9gqWHOxZoomBoky4TJrGIr6kZuT2HrgjqjREWeO+luAjQv7cHYFd8jWQ8Oa7O2yYtXOewfHtCSO3ChDi1c7iXvP95GGG9f3tpfOplBYtXsKmyWvIrvNdXdMyURNC+tGe2UffGAZN2fkxff2rJ30+9A+cEVWnLCbXd761x0X8uiS5SoSKV7O1xZNmfTBy8hzc65mqkDOBm2G97x0NGzOFmG39dOFL1we2t/aR5aYbYbyjHTwUiukbjmYsY40Myn0nw2CJXPoW1NegW52Lwsf3+/rdFcwGvbPL5M3r8Km6E5ubvYSCm2RwiKdGEJLewJSkUUtgaqtbJ3hppMPe0Ed/pVN1q4e9y4b0cGWd9/KD7aMPPjE3wsbAJN9QwcTe1pR3llX0mIf/OrJ25Ym+kclJgYFb7A/IWaeq/XS2qe3Qz4oxpBS04af8HU70JsSazymmzsagDFLG9d2VR7e7lUsaWOkrWU4a/6/QrMEmd7LHG0ACOrobxC7ikZBOTUHE1N1J1gUVgn6mqn2dlppyboWVvG6WlmOXMlYT/LCmE760nblhY43Zh8EBvCYk9hxuN6cYb0j/oDxFQtZERcVJzq5VRNJKTU1PFw1lXPgukFhBfuhk/+C+lYm6FaPOUSmtZxRRUtJMWdtZ3qsRru4uxuhqKSBZLq/FoS7GFKIpKwKqyTdHXS7Ox0UpP0rK2ZEqoaY1pLulW0opq9uTlsijgSnF4Zr8Qcm1VyUlM18TGSTrcwl87wNTIR1uEg6Dkgifwjp+pgZsa45fgF2Izk5f9fAegUDuFSCpayDYS7f8qIDLPTfr18bNPgLhIuZZbgnmDlj5W1kakjqp0dyy1Syc5AOiFri/qIimlizdNtoLbSzNT2a/1LYZR3YWTiQGRSJLRv9DRBa31iSyLERkqjWnMPwAUAU4HX6fr8uU0IxMtXRxITrh7Uqv9Is+wnfHvkbwPAj4mdS/8V/7OQ8WXrAKolEPxgzrptFMxfzwHvJLNakiP00rPWkHCXvoBmDe2UDNx4feAsWB2Tz7JcTwomKEsQ5Z+LNej7w18jgBEIWnxIWCQmwJb9+Oar5ZK8DncBbFYouctKGjxkZUb7YeV6/EOqCAGgGsHGbDAmZEWCchxgDZaKM6aRrYhz5xglE/1wTmcIWUQ8gaNmYWZhpeaDANVcQyKb4n1hGcYkiKn1nnJBEegmm1l6Q3kdRl3hnqkpnkg73EWbYOhUUx5kYSDF1k/jHeP4qMbRn9z7BvG9LgXFMjexY2Zm35c35x7sm/QZ29Xt8mrgC1gWceKu2vBNDll/k+pjDCNt8SYFFqY+ZkOT40nxvuFBLzmjU7BuOShGlrfDeTOKJgpU1kICAA==) format('woff2');font-weight:700;font-style:normal}
+      @font-face{font-family:'Geist Mono';src:url(data:font/woff2;base64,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) format('woff2');font-weight:600;font-style:normal}
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="rgba(17,17,17,0.03)" stroke-width="1" shape-rendering="crispEdges"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="798" height="338"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="800" height="340" fill="url(#grid)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="799" height="339" stroke="rgba(17,17,17,0.13)"/>
+
+  <g font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.35" text-rendering="geometricPrecision">
+    <text x="48" y="44" font-weight="600" letter-spacing="1.7" fill="#111111">DAVI OLIVEIRA</text>
+    <circle cx="562" cy="40" r="3" fill="#1a7f37"/>
+    <text x="752" y="44" text-anchor="end" fill="rgba(17,17,17,0.56)">AVAILABLE FOR FREELANCE</text>
+  </g>
+
+  <g font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-2.2" text-rendering="geometricPrecision">
+    <text x="46" y="160" fill="#111111">AI that ships.</text>
+    <text x="46" y="232" fill="rgba(17,17,17,0.32)">Not AI that demos.</text>
+  </g>
+
+  <line x1="1" y1="286" x2="799" y2="286" stroke="rgba(17,17,17,0.13)"/>
+
+  <g font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.35" text-rendering="geometricPrecision">
+    <text x="48" y="314" fill="rgba(17,17,17,0.56)">GO · TYPESCRIPT · REACT · AWS · POSTGRES · MCP</text>
+    <text x="752" y="314" text-anchor="end" fill="rgba(17,17,17,0.56)">FORTALEZA, BRAZIL · UTC-3</text>
+  </g>
+</svg>
