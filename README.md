@@ -27,9 +27,6 @@ scaling**.
 **[nala-db-mcp](https://github.com/davinpkn/nala-db-mcp)** — an MCP server that lets an agent query SQLite, Postgres, MySQL and SQL Server, read-only, one `DATABASE_URL` away. Run it with `bunx nala-db-mcp`
 <br><sub>TypeScript · Bun · MCP · npm</sub>
 
-**[noelle](https://github.com/davinpkn/noelle)** — an in-memory, SQL Server-compatible database for tests, written in Rust. It speaks TDS over TCP, so your real client stack connects unchanged: no container, works on ARM runners.
-<br><sub>Rust · TDS · SQL Server</sub>
-
 <br>
 
 ## 02 — Services
