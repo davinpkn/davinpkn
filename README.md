@@ -51,11 +51,11 @@ it, and I reply with a plan, a fixed price and a date. Not a pitch.
 ## 03 — Stack
 
 ```text
-languages   Go · TypeScript · SQL · Rust
-backend     Node · Bun · Postgres · SQL Server · Elasticsearch
-frontend    React · Next.js
-cloud       AWS · Docker · GitHub Actions · Nix
-ai          LLMs · agents · MCP · evals · cost caps
+Go · TypeScript · SQL · Rust
+React · Next.js · Node · Bun
+AWS · Docker · GitHub Actions · Nix
+Postgres · SQL Server · Elasticsearch
+LLMs · agents · MCP · evals
 ```
 
 <br>
