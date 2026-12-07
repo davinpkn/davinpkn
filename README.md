@@ -19,48 +19,7 @@ scaling**.
 
 <br>
 
-## 01 — Selected work
-
-**[cajueiro](https://github.com/davinpkn/cajueiro)** — self-hosted AI reporting over SQL. A catalog layer decides what the model can see, Kysely compiles the query, and the result comes back as a live dashboard over MCP.
-<br><sub>TypeScript · MCP · Postgres · Kysely</sub>
-
-**[nala-db-mcp](https://github.com/davinpkn/nala-db-mcp)** — an MCP server that lets an agent query SQLite, Postgres, MySQL and SQL Server, read-only, one `DATABASE_URL` away. Run it with `bunx nala-db-mcp`
-<br><sub>TypeScript · Bun · MCP · npm</sub>
-
-<br>
-
-## 02 — Services
-
-**Rescue an AI-built MVP.** Built with Lovable, Bolt or Cursor, and now auth is
-loose, queries time out, deploys overwrite each other. I read the repo, rank what
-is actually blocking you, and fix it in that order.
-
-**Put AI inside an existing product.** A copilot over your own data, search that
-understands intent, an agent that calls your internal APIs through MCP tools —
-with timeouts, cost caps, logs and tests for the answers that come back wrong.
-
-**Build the service underneath.** Go or TypeScript services, Postgres schemas and
-migrations, React front ends, deployed on AWS with logs, alerts and a rollback
-path.
-
-Every engagement starts the same way: you send the repo and the failure, I read
-it, and I reply with a plan, a fixed price and a date. Not a pitch.
-
-<br>
-
-## 03 — Stack
-
-```text
-Go · TypeScript · SQL · Rust
-React · Next.js · Node · Bun
-AWS · Docker · GitHub Actions · Nix
-Postgres · SQL Server · Elasticsearch
-LLMs · agents · MCP · evals
-```
-
-<br>
-
-## 04 — Contact
+## Contact
 
 Have an MVP that needs rescuing, or a feature that has to ship? Send the repo and
 what is breaking.
