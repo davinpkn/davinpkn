@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" fill="none" role="img" aria-labelledby="t">
   <title id="t">Davi Oliveira — software engineer for the part after the prototype</title>
-  <desc>Davi Oliveira, software engineer for the part after the prototype. Taking on a few good problems, Fortaleza, Brazil, UTC-3. Go, TypeScript, React, AWS, Postgres, MCP.</desc>
+  <desc>Davi Oliveira, software engineer for the part after the prototype. Fortaleza, Brazil, UTC-3. Go, TypeScript, React, AWS, Postgres, MCP.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" stroke="rgba(240,246,252,0.05)" stroke-width="1" shape-rendering="crispEdges"/>

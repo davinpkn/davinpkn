@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.aaa044.svg">
-  <img src="./assets/hero-light.aaa044.svg" alt="Davi Oliveira — software engineer for the part after the prototype" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.60d941.svg">
+  <img src="./assets/hero-light.60d941.svg" alt="Davi Oliveira — software engineer for the part after the prototype" width="100%">
 </picture>
 
 <br>
