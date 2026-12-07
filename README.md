@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" alt="Davi Oliveira — AI that ships. Not AI that demos." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.e4aa82.svg">
+  <img src="./assets/hero-light.e4aa82.svg" alt="Davi Oliveira — AI that ships. Not AI that demos." width="100%">
 </picture>
 
 <br>
