@@ -5,13 +5,12 @@
 
 <br>
 
-I put LLMs into working products and repair the ones AI wrote. I'm a software
-engineer in Fortaleza, Brazil (UTC−3), tech lead at MPLAN, and I've spent 5+
-years on Go, TypeScript and Postgres in production.
+I'm a software engineer in Fortaleza, Brazil (UTC−3), tech lead at MPLAN, with
+more than five years building and running production systems. Most of my work is
+Go and TypeScript services, React front ends and the data and infrastructure
+underneath, with LLM features where they help.
 
-I take 20–30 h/week of freelance work. Two things usually land on my desk: **an AI
-feature that has to survive production**, and **an AI-generated MVP that stopped
-scaling**.
+I take 20–30 h/week of freelance work.
 
 <sub>Currently building **mvp-surgeon**, an audit CLI for AI-generated MVPs, and **copilot-starter**, a Postgres copilot template with tool permissions, cost caps and evals.</sub>
 
