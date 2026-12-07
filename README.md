@@ -19,8 +19,7 @@ scaling**.
 
 ## Contact
 
-Have an MVP that needs rescuing, or a feature that has to ship? Send the repo and
-what is breaking.
+Tell me what's breaking, or what you're building. English or Portuguese.
 
 **[davioliveira.java@gmail.com](mailto:davioliveira.java@gmail.com)** · [github.com/davinpkn](https://github.com/davinpkn)
 
